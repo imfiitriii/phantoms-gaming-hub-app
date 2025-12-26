@@ -1,0 +1,799 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{58315C23-BA3C-4D55-9F41-BD64706389A1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>PHANTOMS.My.MyApplication</StartupObject>
+    <RootNamespace>PHANTOMS</RootNamespace>
+    <AssemblyName>PHANTOMS</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>PHANTOMS.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>PHANTOMS.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmAdminManageMentor.Designer.vb">
+      <DependentUpon>frmAdminManageMentor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminManageMentor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminManageNews.Designer.vb">
+      <DependentUpon>frmAdminManageNews.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminManageNews.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminManageUsers.Designer.vb">
+      <DependentUpon>frmAdminManageUsers.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminManageUsers.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminPanel.Designer.vb">
+      <DependentUpon>frmAdminPanel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminPanel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAssessmentResult.Designer.vb">
+      <DependentUpon>frmAssessmentResult.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAssessmentResult.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCreateTeam.Designer.vb">
+      <DependentUpon>frmCreateTeam.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmCreateTeam.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageShop.Designer.vb">
+      <DependentUpon>frmManageShop.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageShop.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMLMentorApplication.Designer.vb">
+      <DependentUpon>frmMLMentorApplication.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMLMentorApplication.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMLMentorInfo.Designer.vb">
+      <DependentUpon>frmMLMentorInfo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMLMentorInfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMLMentorSettings.Designer.vb">
+      <DependentUpon>frmMLMentorSettings.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMLMentorSettings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMLTeamInfo.Designer.vb">
+      <DependentUpon>frmMLTeamInfo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMLTeamInfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMobileLegendsAssessment.Designer.vb">
+      <DependentUpon>frmMobileLegendsAssessment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMobileLegendsAssessment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMobileLegendsMentoring.Designer.vb">
+      <DependentUpon>frmMobileLegendsMentoring.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMobileLegendsMentoring.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMobileLegendsQuestions.Designer.vb">
+      <DependentUpon>frmMobileLegendsQuestions.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMobileLegendsQuestions.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMobileLegendsTeamup.Designer.vb">
+      <DependentUpon>frmMobileLegendsTeamup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMobileLegendsTeamup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMobileLegendsMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMobileLegendsMain.Designer.vb">
+      <DependentUpon>frmMobileLegendsMain.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGameCommunity.Designer.vb">
+      <DependentUpon>frmGameCommunity.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmGameCommunity.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmHome.Designer.vb">
+      <DependentUpon>frmHome.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmHome.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMainMenu.Designer.vb">
+      <DependentUpon>frmMainMenu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMainMenu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMobileLegends.Designer.vb">
+      <DependentUpon>frmMobileLegends.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMobileLegends.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPaymentPage.Designer.vb">
+      <DependentUpon>frmPaymentPage.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPaymentPage.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPHANTOMSGUIDE.Designer.vb">
+      <DependentUpon>frmPHANTOMSGUIDE.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPHANTOMSGUIDE.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmProfile.Designer.vb">
+      <DependentUpon>frmProfile.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmProfile.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmProfileEdit.Designer.vb">
+      <DependentUpon>frmProfileEdit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmProfileEdit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPUBG.Designer.vb">
+      <DependentUpon>frmPUBG.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPUBG.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPUBGAssessment.Designer.vb">
+      <DependentUpon>frmPUBGAssessment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPUBGAssessment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPUBGAssessmentResult.Designer.vb">
+      <DependentUpon>frmPUBGAssessmentResult.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPUBGAssessmentResult.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPUBGCreateTeam.Designer.vb">
+      <DependentUpon>frmPUBGCreateTeam.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPUBGCreateTeam.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPUBGMain.Designer.vb">
+      <DependentUpon>frmPUBGMain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPUBGMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPUBGMentorApplication.Designer.vb">
+      <DependentUpon>frmPUBGMentorApplication.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPUBGMentorApplication.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPUBGMentorInfo.Designer.vb">
+      <DependentUpon>frmPUBGMentorInfo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPUBGMentorInfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPUBGMentoring.Designer.vb">
+      <DependentUpon>frmPUBGMentoring.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPUBGMentoring.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPUBGMentorSettings.Designer.vb">
+      <DependentUpon>frmPUBGMentorSettings.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPUBGMentorSettings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPUBGQuestions.Designer.vb">
+      <DependentUpon>frmPUBGQuestions.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPUBGQuestions.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPUBGTeamEdit.Designer.vb">
+      <DependentUpon>frmPUBGTeamEdit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPUBGTeamEdit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPUBGTeamInfo.Designer.vb">
+      <DependentUpon>frmPUBGTeamInfo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPUBGTeamInfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPUBGTeamup.Designer.vb">
+      <DependentUpon>frmPUBGTeamup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPUBGTeamup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRankInfo.Designer.vb">
+      <DependentUpon>frmRankInfo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmRankInfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRegister.Designer.vb">
+      <DependentUpon>frmRegister.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmRegister.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRegisterGuide.Designer.vb">
+      <DependentUpon>frmRegisterGuide.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmRegisterGuide.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmShop.Designer.vb">
+      <DependentUpon>frmShop.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmShop.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSignIn.Designer.vb">
+      <DependentUpon>frmSignIn.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSignIn.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTeamEdit.Designer.vb">
+      <DependentUpon>frmTeamEdit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmTeamEdit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUserInfo.Designer.vb">
+      <DependentUpon>frmUserInfo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmUserInfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GlobalVariable.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="SplashScreenPHANTOMS.Designer.vb">
+      <DependentUpon>SplashScreenPHANTOMS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SplashScreenPHANTOMS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="frmAdminManageMentor.resx">
+      <DependentUpon>frmAdminManageMentor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminManageNews.resx">
+      <DependentUpon>frmAdminManageNews.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminManageUsers.resx">
+      <DependentUpon>frmAdminManageUsers.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminPanel.resx">
+      <DependentUpon>frmAdminPanel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAssessmentResult.resx">
+      <DependentUpon>frmAssessmentResult.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCreateTeam.resx">
+      <DependentUpon>frmCreateTeam.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGameCommunity.resx">
+      <DependentUpon>frmGameCommunity.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmHome.resx">
+      <DependentUpon>frmHome.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMainMenu.resx">
+      <DependentUpon>frmMainMenu.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmManageShop.resx">
+      <DependentUpon>frmManageShop.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMLMentorApplication.resx">
+      <DependentUpon>frmMLMentorApplication.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMLMentorInfo.resx">
+      <DependentUpon>frmMLMentorInfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMLMentorSettings.resx">
+      <DependentUpon>frmMLMentorSettings.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMLTeamInfo.resx">
+      <DependentUpon>frmMLTeamInfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMobileLegends.resx">
+      <DependentUpon>frmMobileLegends.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMobileLegendsAssessment.resx">
+      <DependentUpon>frmMobileLegendsAssessment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMobileLegendsMain.resx">
+      <DependentUpon>frmMobileLegendsMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMobileLegendsMentoring.resx">
+      <DependentUpon>frmMobileLegendsMentoring.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMobileLegendsQuestions.resx">
+      <DependentUpon>frmMobileLegendsQuestions.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMobileLegendsTeamup.resx">
+      <DependentUpon>frmMobileLegendsTeamup.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPaymentPage.resx">
+      <DependentUpon>frmPaymentPage.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPHANTOMSGUIDE.resx">
+      <DependentUpon>frmPHANTOMSGUIDE.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmProfile.resx">
+      <DependentUpon>frmProfile.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmProfileEdit.resx">
+      <DependentUpon>frmProfileEdit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPUBG.resx">
+      <DependentUpon>frmPUBG.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPUBGAssessment.resx">
+      <DependentUpon>frmPUBGAssessment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPUBGAssessmentResult.resx">
+      <DependentUpon>frmPUBGAssessmentResult.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPUBGCreateTeam.resx">
+      <DependentUpon>frmPUBGCreateTeam.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPUBGMain.resx">
+      <DependentUpon>frmPUBGMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPUBGMentorApplication.resx">
+      <DependentUpon>frmPUBGMentorApplication.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPUBGMentorInfo.resx">
+      <DependentUpon>frmPUBGMentorInfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPUBGMentoring.resx">
+      <DependentUpon>frmPUBGMentoring.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPUBGMentorSettings.resx">
+      <DependentUpon>frmPUBGMentorSettings.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPUBGQuestions.resx">
+      <DependentUpon>frmPUBGQuestions.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPUBGTeamEdit.resx">
+      <DependentUpon>frmPUBGTeamEdit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPUBGTeamInfo.resx">
+      <DependentUpon>frmPUBGTeamInfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPUBGTeamup.resx">
+      <DependentUpon>frmPUBGTeamup.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRankInfo.resx">
+      <DependentUpon>frmRankInfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRegister.resx">
+      <DependentUpon>frmRegister.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRegisterGuide.resx">
+      <DependentUpon>frmRegisterGuide.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmShop.resx">
+      <DependentUpon>frmShop.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSignIn.resx">
+      <DependentUpon>frmSignIn.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTeamEdit.resx">
+      <DependentUpon>frmTeamEdit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUserInfo.resx">
+      <DependentUpon>frmUserInfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SplashScreenPHANTOMS.resx">
+      <DependentUpon>SplashScreenPHANTOMS.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1749798950887.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\9046092.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\90460921.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\90460922.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\account_8246895.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\account_82468951.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Black Minimalist Abstract Phone Wallpaper %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\call of duty.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\call of duty1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\chess logo white 2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\chess logo white.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\chess.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\coc logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cod logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cod logo1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\imageedit_1_9934576959.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\IMG_20250610_212637_278.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\IMG_20250610_213830_482.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\IMG_20250610_213831_339 %281%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\IMG_20250610_213831_339 %281%291.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\IMG_20250613_145734_879.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LOGO.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ml logo transparent.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mobile legends.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pes logo trabsparent 2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pes logo transparent.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PHANTOMS Guide.pdf" />
+    <None Include="Resources\pubg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled design %285%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled_design__1___1_-removebg-preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 5.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\17497989508871.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\IMG_20250610_212637_2781.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\IMG_20250610_213830_4821.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\IMG_20250610_213831_339 %281%292.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\IMG_20250610_213831_339.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\IMG_20250613_145734_8791.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 21.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 31.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 41.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 51.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\17497989508872.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled_design__1___1_-removebg-preview1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Black Minimalist Abstract Phone Wallpaper %282%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pubg1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ml logo transparent1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pes logo trabsparent 21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cod logo2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\coc logo1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\chess logo white 21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 52.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TEAM UP button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BE A MENTOR.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BE A MENTOR1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EVALUATE YOUR SKILLS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EVALUATE YOUR SKILLS 2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 6.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 7.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\google play card.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit logo1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add A Profile picture.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\9046092 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\90460923.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add A picture.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SPLASH SCREEN.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DEFAULT TEAM LOGO.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pubg wallpaper.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pubg teamup button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pubg evaluate your skills.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pubg be a mentor.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 11.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 10.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\up arrow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\coins symbol.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaper 12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\team up visuals.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mentor visuals 1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mentor visuals 2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\game card visuals.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Valorant logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-07-23 013812.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\5.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>
